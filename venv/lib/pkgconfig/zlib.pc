@@ -1,0 +1,13 @@
+prefix=/Library/Workspace/Copilot-Agentic-AI/venv
+exec_prefix=/Library/Workspace/Copilot-Agentic-AI/venv
+libdir=/Library/Workspace/Copilot-Agentic-AI/venv/lib
+sharedlibdir=/Library/Workspace/Copilot-Agentic-AI/venv/lib
+includedir=/Library/Workspace/Copilot-Agentic-AI/venv/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
