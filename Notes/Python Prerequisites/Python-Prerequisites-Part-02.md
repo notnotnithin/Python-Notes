@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 2 of 9
 
-[← Previous](Python-Prerequisites-Part-01.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-03.md)
+[← Previous](./Python-Prerequisites-Part-01.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-03.md)
 
 ## Introduction to Operators
 
@@ -2010,4 +2010,4 @@ for num in range(1, 101):
 
 ---
 
-[← Previous](Python-Prerequisites-Part-01.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-03.md)
+[← Previous](./Python-Prerequisites-Part-01.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-03.md)

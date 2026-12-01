@@ -1,6 +1,6 @@
 # Python Prerequisites Continued: Part 1 of 5
 
-← Previous · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-02.md)
+← Previous · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-02.md)
 
 [00:00:54](https://www.udemy.com/course/complete-agentic-ai-bootcamp-with-langgraph-and-langchain/learn/lecture/50062737#overview)
 
@@ -1899,4 +1899,4 @@ print(series)
 
 ---
 
-← Previous · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-02.md)
+← Previous · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-02.md)

@@ -1,6 +1,6 @@
 # Python Prerequisites Continued: Part 3 of 5
 
-[← Previous](Python-Prerequisites-Continued-Part-02.md) · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-04.md)
+[← Previous](./Python-Prerequisites-Continued-Part-02.md) · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-04.md)
 
 ### Python Pickle Files
 
@@ -855,4 +855,4 @@ divide(20, 0)
 
 ---
 
-[← Previous](Python-Prerequisites-Continued-Part-02.md) · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-04.md)
+[← Previous](./Python-Prerequisites-Continued-Part-02.md) · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-04.md)

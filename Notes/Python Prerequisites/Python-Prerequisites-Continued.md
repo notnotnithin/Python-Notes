@@ -15,8 +15,8 @@ hovernotes-id: doc_2f392c8e-1a99-4daf-95b0-a2bbca48f0af
 
 These notes are split into parts so GitHub can render them.
 
-1. [Part 1](Python-Prerequisites-Continued-Part-01.md): Decorators, NumPy for Data Analysis, Pandas
-2. [Part 2](Python-Prerequisites-Continued-Part-02.md): Series Structure and Dictionary Creation
-3. [Part 3](Python-Prerequisites-Continued-Part-03.md): Python Logging, Logging with Multiple Loggers
-4. [Part 4](Python-Prerequisites-Continued-Part-04.md): Pydantic
-5. [Part 5](Python-Prerequisites-Continued-Part-05.md): Getting Started with LangChain and OpenAI
+1. [Part 1](./Python-Prerequisites-Continued-Part-01.md): Decorators, NumPy for Data Analysis, Pandas
+2. [Part 2](./Python-Prerequisites-Continued-Part-02.md): Series Structure and Dictionary Creation
+3. [Part 3](./Python-Prerequisites-Continued-Part-03.md): Python Logging, Logging with Multiple Loggers
+4. [Part 4](./Python-Prerequisites-Continued-Part-04.md): Pydantic
+5. [Part 5](./Python-Prerequisites-Continued-Part-05.md): Getting Started with LangChain and OpenAI

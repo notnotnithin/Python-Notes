@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 5 of 9
 
-[← Previous](Python-Prerequisites-Part-04.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-06.md)
+[← Previous](./Python-Prerequisites-Part-04.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-06.md)
 
 ## Functions in Python
 
@@ -1435,4 +1435,4 @@ print(is_valid_email("invalid-email"))   # Output: False
 
 ---
 
-[← Previous](Python-Prerequisites-Part-04.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-06.md)
+[← Previous](./Python-Prerequisites-Part-04.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-06.md)

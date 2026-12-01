@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 6 of 9
 
-[← Previous](Python-Prerequisites-Part-05.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-07.md)
+[← Previous](./Python-Prerequisites-Part-05.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-07.md)
 
 ## Lambda Functions in Python
 
@@ -1885,4 +1885,4 @@ print(match.group())
 
 ---
 
-[← Previous](Python-Prerequisites-Part-05.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-07.md)
+[← Previous](./Python-Prerequisites-Part-05.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-07.md)

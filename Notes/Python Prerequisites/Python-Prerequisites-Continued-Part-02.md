@@ -1,6 +1,6 @@
 # Python Prerequisites Continued: Part 2 of 5
 
-[← Previous](Python-Prerequisites-Continued-Part-01.md) · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-03.md)
+[← Previous](./Python-Prerequisites-Continued-Part-01.md) · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-03.md)
 
 ### Series Structure and Dictionary Creation
 
@@ -1802,4 +1802,4 @@ pd.read_excel('data.xlsx')
 
 ---
 
-[← Previous](Python-Prerequisites-Continued-Part-01.md) · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-03.md)
+[← Previous](./Python-Prerequisites-Continued-Part-01.md) · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-03.md)

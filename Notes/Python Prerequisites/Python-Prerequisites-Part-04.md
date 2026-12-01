@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 4 of 9
 
-[← Previous](Python-Prerequisites-Part-03.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-05.md)
+[← Previous](./Python-Prerequisites-Part-03.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-05.md)
 
 ## Dictionaries
 
@@ -1528,4 +1528,4 @@ for sub_tuple in nested_tuple:
 
 ---
 
-[← Previous](Python-Prerequisites-Part-03.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-05.md)
+[← Previous](./Python-Prerequisites-Part-03.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-05.md)

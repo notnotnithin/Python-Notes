@@ -1,6 +1,6 @@
 # Python Prerequisites Continued: Part 4 of 5
 
-[← Previous](Python-Prerequisites-Continued-Part-03.md) · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-05.md)
+[← Previous](./Python-Prerequisites-Continued-Part-03.md) · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-05.md)
 
 ## Pydantic
 
@@ -901,4 +901,4 @@ print(User.model_json_schema())
 
 ---
 
-[← Previous](Python-Prerequisites-Continued-Part-03.md) · [Index](Python-Prerequisites-Continued.md) · [Next →](Python-Prerequisites-Continued-Part-05.md)
+[← Previous](./Python-Prerequisites-Continued-Part-03.md) · [Index](./Python-Prerequisites-Continued.md) · [Next →](./Python-Prerequisites-Continued-Part-05.md)

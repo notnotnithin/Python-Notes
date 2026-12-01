@@ -1,6 +1,6 @@
 # Python Prerequisites Continued: Part 5 of 5
 
-[← Previous](Python-Prerequisites-Continued-Part-04.md) · [Index](Python-Prerequisites-Continued.md) · Next →
+[← Previous](./Python-Prerequisites-Continued-Part-04.md) · [Index](./Python-Prerequisites-Continued.md) · Next →
 
 ## Getting Started with LangChain and OpenAI
 
@@ -1544,4 +1544,4 @@ type(text[0])
 
 ---
 
-[← Previous](Python-Prerequisites-Continued-Part-04.md) · [Index](Python-Prerequisites-Continued.md) · Next →
+[← Previous](./Python-Prerequisites-Continued-Part-04.md) · [Index](./Python-Prerequisites-Continued.md) · Next →

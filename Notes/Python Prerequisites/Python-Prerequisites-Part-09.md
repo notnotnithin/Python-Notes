@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 9 of 9
 
-[← Previous](Python-Prerequisites-Part-08.md) · [Index](Python-Prerequisites.md) · Next →
+[← Previous](./Python-Prerequisites-Part-08.md) · [Index](./Python-Prerequisites.md) · Next →
 
 ## Encapsulation
 
@@ -1405,4 +1405,4 @@ print(next(string_iterator)) # Output: e
 
 ---
 
-[← Previous](Python-Prerequisites-Part-08.md) · [Index](Python-Prerequisites.md) · Next →
+[← Previous](./Python-Prerequisites-Part-08.md) · [Index](./Python-Prerequisites.md) · Next →

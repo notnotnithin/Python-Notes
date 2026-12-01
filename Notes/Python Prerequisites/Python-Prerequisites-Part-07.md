@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 7 of 9
 
-[← Previous](Python-Prerequisites-Part-06.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-08.md)
+[← Previous](./Python-Prerequisites-Part-06.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-08.md)
 
 ## File Handling
 
@@ -1367,4 +1367,4 @@ finally:
 
 ---
 
-[← Previous](Python-Prerequisites-Part-06.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-08.md)
+[← Previous](./Python-Prerequisites-Part-06.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-08.md)

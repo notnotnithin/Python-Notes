@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 8 of 9
 
-[← Previous](Python-Prerequisites-Part-07.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-09.md)
+[← Previous](./Python-Prerequisites-Part-07.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-09.md)
 
 ## Classes and Objects
 
@@ -1861,4 +1861,4 @@ start_vehicle(car)
 
 ---
 
-[← Previous](Python-Prerequisites-Part-07.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-09.md)
+[← Previous](./Python-Prerequisites-Part-07.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-09.md)

@@ -1,6 +1,6 @@
 # Python Prerequisites: Part 3 of 9
 
-[← Previous](Python-Prerequisites-Part-02.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-04.md)
+[← Previous](./Python-Prerequisites-Part-02.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-04.md)
 
 ## Data Structures: Lists
 
@@ -2008,4 +2008,4 @@ print(len(unique_words))
 
 ---
 
-[← Previous](Python-Prerequisites-Part-02.md) · [Index](Python-Prerequisites.md) · [Next →](Python-Prerequisites-Part-04.md)
+[← Previous](./Python-Prerequisites-Part-02.md) · [Index](./Python-Prerequisites.md) · [Next →](./Python-Prerequisites-Part-04.md)
